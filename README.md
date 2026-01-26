@@ -1,2 +1,2 @@
 # my-java-app
-for jenkins
+for jenkins SCM
