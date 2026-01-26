@@ -13,11 +13,11 @@ pipeline {
       }
     }
     stage ("Done') {
-          steps {
+      steps {
             echo 'Pipeline steps completed!'
-          }
-           }
-           }
-           }
+      }
+    }
+  }
+}
            
            
